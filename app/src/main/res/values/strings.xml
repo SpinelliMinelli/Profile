@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">My Profile</string>
+    <string name="b_s_information_technology">B.S. Information Technology</string>
+    <string name="capella_university">Capella University</string>
+    <string name="rachel_orr">Rachel Orr</string>
+    <string name="software_development">Software Development</string>
+    <string name="programming_and_application_development">Programming and Application Development</string>
+    <string name="skills_mobile_desktop_and_web_development">Skills: Mobile, Desktop and Web Development</string>
+    <string name="coding_languages">Coding Languages:</string>
+    <string name="my_hobbies_include_nphotography_ntraveling_nlearning_new_things_nand_most_of_all_nspending_time_with_family">My Hobbies Include: \nPhotography\nTraveling\nLearning New Things\nAnd Most Of All\nSpending Time With Family</string>
+    <string name="coding_languages_n_java_n_python_n_c_n_php_n_sql_n_html_n_css">Coding Languages: \n-Java \n-Python \n-C++ \n-PHP \n-SQL \n-HTML /n-CSS</string>
+    <string name="expected_graduation_fall_2026">Expected Graduation: Fall 2026</string>
+    <string name="name">SpinelliMinelli</string>
+</resources>
